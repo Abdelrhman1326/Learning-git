@@ -96,13 +96,68 @@ git merge math-feature
 
 How does Git choose between the versions?
 
-```Plaintext
-Base    main    math-feature    Result
- x       x           y            y        (a change beats no change)
- x       y           x            y
- x       y           y            y        (same change)
- x       y           z         CONFLICT
+Case 1:
+The **base** was:
+```c++
+int age = 20;
 ```
+**main** is:
+```c++
+int age = 20; // no change
+```
+**math-feature** is:
+```c++
+int age = 25; // changed
+```
+In this case **math-feature** version will be chosen since it has the latest update.
+
+Case 2:
+The **base**:
+```c++
+int age = 20;
+```
+**main** is:
+```c++
+int age = 25; // changed
+```
+**math-feature** is:
+```c++
+int age = 20; // no change
+```
+In this case **main** version will be chosen since it has the latest update.
+
+Case 3:
+Both branches made the same change in the code:
+The **base**:
+```c++
+int age = 20;
+```
+**main** is:
+```c++
+int age = 25; // changed
+```
+**math-feature** is:
+```c++
+int age = 25; // changed
+```
+In this case both branches are changed but no conflict arised, so **math-feature** is merged normally to main.
+
+Case 4 (CONFLICT):
+Both branches made a change in the code:
+**base** was:
+```c++
+int age = 20;
+```
+**main** is:
+```c++
+int age = 25; // changed
+```
+**math-feature** is:
+```c++
+int age = 30; // changed
+```
+
+Result: **CONFLICT**, git can't determine which version should be chosen while merging.
 
 So not every three-way merge causes a conflict. But we should still test the code after merging.
 
