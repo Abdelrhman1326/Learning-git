@@ -2,8 +2,6 @@
 
 We can now branch and merge. But what happens when two branches fight over the same line, or when we have to leave our work half done?
 
-*Adapted from "Lab 3" (System Analysis and Design) by Sahar Saber, Ahmed Hatem and Saif AlDeen Sameh.*
-
 ## A Conflict Example
 
 On `main`, we make `my_sum()` take three numbers. On `math-feature`, we rename it to `sum()`. Both changed the same line:
