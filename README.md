@@ -1,6 +1,6 @@
 # Learning Git
 
-Short notes that take us from our first commit to merging branches. Read them in order.
+Learning Git in deep, study the the chapters in order.
 
 ## Chapters
 
