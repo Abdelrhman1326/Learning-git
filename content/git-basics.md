@@ -114,4 +114,4 @@ git reset --hard TagName
 
 ---
 
-**Back to:** [Index](README.md) · **Next:** [Branching and Merging](branching-and-merging.md)
+**Back to:** [Index](../README.md) · **Next:** [Branching and Merging](branching-and-merging.md)
