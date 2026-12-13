@@ -159,4 +159,4 @@ git log --all --oneline --decorate --graph
 
 ---
 
-**Back to:** [Index](../README.md) · **Previous:** [Branching and Merging](branching-and-merging.md)
+**Back to:** [Index](../README.md) · **Previous:** [Branching and Merging](branching-and-merging.md) · **Next:** [Cherry Pick](cherry-pick.md)
