@@ -4,5 +4,5 @@ Learning Git in deep, study the the chapters in order.
 
 ## Chapters
 
-1. [Git Basics](git-basics.md): commits, the three areas, unstaging, history, going back, tags
-2. [Branching and Merging](branching-and-merging.md): branches, HEAD, merging, conflicts, `.gitignore`, practice
+1. [Git Basics](./content/git-basics.md): commits, the three areas, unstaging, history, going back, tags
+2. [Branching and Merging](./content/branching-and-merging.md): branches, HEAD, merging, conflicts, `.gitignore`, practice

@@ -2,8 +2,6 @@
 
 Suppose we have an idea for a new feature, but we're not sure it will work, and we don't want to break the code that already works. This is where branches come in.
 
-*Adapted from "Lab 2: Branching and Merging Types" by Sahar Saber and Ahmed Hatem.*
-
 ## What is a Branch?
 
 A **branch** is just a lightweight movable pointer to a commit. When we commit, the pointer moves forward to the new commit.
